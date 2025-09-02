@@ -1,0 +1,30 @@
+.checkout-head{
+    background-image: url(imgs/checkout/Rectangle\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    background-color: white;
+}
+
+.checkout-logo{
+    margin-top: 20%;
+    
+    margin-bottom: 15%;
+}
+.bill h4{
+    margin-bottom: 2rem;
+}
+.billing-details input{
+    border-radius: 0.5rem;
+    padding: 1rem 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+.rewards{
+    background-color: #FAF3EA;
+}
+.rewardss{
+    padding-top: 7%;
+    padding-bottom: 7%;
+}

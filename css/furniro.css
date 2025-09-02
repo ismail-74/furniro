@@ -1,0 +1,237 @@
+/*normalization*/
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
+*{box-sizing: border-box;  /*  */margin: 0;padding: 0; font-family: "Poppins", sans-serif;}
+ul{list-style: none;}
+a{text-decoration: none; color: black;}
+
+
+/*main classes*/
+.container{width: 90%;margin: 0 auto;}
+.container-flued{width: 100%;}
+.img-flued{width: 100%; height: 100%;}
+.overflow-hidden{overflow: hidden;}
+
+
+
+
+
+.col-1{width: calc(100% /12 );}
+.col-2{width: calc(100% /12 *2);}
+.col-3{width: calc(100% /12 *3);}
+.col-4{width: calc(100% /12 *4);}
+.col-5{width: calc(100% /12 *5);}
+.col-6{width: calc(100% /12 *6);}
+.col-7{width: calc(100% /12 *7);}
+.col-8{width: calc(100% /12 *8);}
+.col-9{width: calc(100% /12 *9);}
+.col-10{width: calc(100% /12 *10);}
+.col-11{width: calc(100% /12 *11);}
+.col-12{width: calc(100% /12 *12);}
+
+
+.bg-white{background-color: white;}
+.text-white{color: white;}
+.text-dark{color: #333333;}
+.light{color: #9F9F9F;}
+.caramil{color: #B88E2F;}
+
+
+.circle{border-radius: 50%;}
+.rounded{border-radius: 1rem;}
+
+
+.text-center{text-align: center;}
+.text-justify{text-align: justify;}
+
+/*start flex*/
+.d-flex{display: flex; flex-wrap: wrap; align-items: center;}
+.d-flex-col{flex-direction: column;}
+.justify-content-between{justify-content: space-between;}
+.justify-content-center{justify-content: center;}
+
+.justify-content-between{justify-content: space-around;}
+.justify-content-center{justify-content: center;}
+
+.justify-items-center{align-items: center;}
+.justify-items-start{align-items: flex-start;}
+
+.text-end{text-align: end;}
+/*end flex*/
+
+
+.direction-rtl{direction: rtl;}
+.direction-ltr{direction: ltr;}
+
+
+/*main colors*/
+.main-color{color: ;}
+.second-color{color:#666666 ;}
+.main-bg{background-color: ;}
+
+
+/* h */
+h4{
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+h2{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 3rem;
+    line-height: 3rem;
+    letter-spacing: 0;
+}
+p{
+    color: #666666;
+}
+hr{
+    border: 1px solid #e1e3e6;
+    width: 100%;
+}
+ span{
+    text-decoration: line-through;
+ }
+
+/*features*/
+.special-text{
+    letter-spacing: 0.2rem;
+}
+/*features*/
+
+
+/* start margins and padding*/
+.mt-3{ margin-top: 3%;}
+.mb-3{margin-bottom: 3%;}
+.mt-1{ margin-top: 1%;}
+.mb-1{margin-bottom: 1%;}
+.p-1{padding: 1%;}
+.p{padding: 2%;}
+
+/*end and padding*/
+
+
+.btn-main{
+    background-color: #B88E2F;
+    padding: 1rem 2rem;
+    margin-top: 2rem;
+
+}
+.btn-main-light{
+    background-color: white;
+    padding: 1rem 2rem;
+    margin: 1rem;
+    border: 1px solid #B88E2F;
+    transition: 0.5S;
+
+}
+.btn-main-light:hover{background-color: #B88E2F;}
+.btn-main-light:hover a{color: white;}
+
+
+
+
+/*------------home------------------*/
+
+nav{
+    padding-top:1% ;
+    padding-bottom: 1%;
+    
+}
+.home{
+    height: 100vh;
+}
+.checkout-head{
+    height: 100vb;
+}
+
+.hero{
+    overflow: hidden;
+    background-image: url(imgs/scandinavian-interior-mockup-wall-decal-background\ 1\ \(1\).png);
+}
+.discover{
+    padding: 3% 2%;
+    background-color: #FFF3E3;
+    margin-top: 15%;
+    margin-bottom:10%;
+    margin-left: 50%;
+}
+
+
+/*------------ end home------------------*/
+
+/*----------------start product section---------*/ 
+section{
+    margin-top: 5%;
+}
+
+.front{
+    background-color: #F4F5F7;
+    position: relative;
+    overflow: hidden;
+}
+.product-description *{
+    padding: 1%;
+}
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 0%;
+    display: none;
+    padding-top: 50%;
+}
+.front:hover .overlay{
+    display: block;
+}
+/*----------------end product section---------*/ 
+
+.rooms{
+    background-color: #FCF8F3;
+}
+.explore{
+    margin: 5%;
+}
+
+
+
+
+
+.gallary {
+}
+.row-one{
+}
+
+
+.row-one img{
+}
+
+
+footer{margin-top: 5rem; padding-top: 5rem;}
+footer h4{
+    margin-bottom: 6%;
+}
+footer input{
+    border: none;
+    border-bottom: 1px solid #9F9F9F;
+}
+footer button{
+    border: none;
+    border-bottom: 1px solid #666666;
+}
+ td{
+    padding: 1rem;
+}
+
+
+
+
+
+
